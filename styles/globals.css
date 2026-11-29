@@ -520,3 +520,137 @@ main {
     /* muestra la manita al pasar el mouse */
 }
 
+/* ==================== CELULAR Y TABLET ==================== */
+/* Todo lo de adentro aplica SOLO si la pantalla mide 768px o menos */
+@media (max-width: 768px) {
+
+    /* ----- HEADER ----- */
+    header {
+        justify-content: center;   /* centra logo, menú y botón */
+        gap: 5px;
+    }
+
+    nav a {
+        margin: 0 6px;             /* links del menú más juntos */
+        font-size: 0.95rem;
+    }
+
+    /* ----- HERO (portada) ----- */
+    main .portada {
+        justify-content: center;   /* centra la imagen cuando baja del texto */
+    }
+
+    main .hero {
+        padding: 30px 20px;        /* menos espacio a los lados */
+    }
+
+    main .hero br {
+        display: none;             /* quita los saltos de línea forzados del HTML */
+    }
+
+    main .hero h1 {
+        font-size: 2.2rem;         /* título más chico para que quepa */
+        margin: 10px 0;
+    }
+
+    main .hero p {
+        font-size: 1.2rem;
+        margin: 10px 0;
+    }
+
+    .badge {
+        margin: 10px 0;            /* el badge tenía 45px de margen, mucho para celular */
+    }
+
+    .botones-hero {
+        margin: 10px 0;            /* alinea con el título (que ya no tiene 30px) */
+    }
+
+    main .equipo {
+        margin: 20px;              /* menos margen para que no se salga */
+    }
+
+    main .equipo .img-mascotas {
+        width: 100%;               /* la imagen se ajusta al ancho disponible */
+    }
+
+    /* ----- SERVICIOS ----- */
+    .seccion-servicios h2 {
+        font-size: 2.2rem;
+    }
+
+    .seccion-servicios p {
+        font-size: 1.2rem;
+    }
+
+    .seccion-servicios .card-container {
+        padding: 30px 15px;        /* antes 50px 100px: en celular no cabe */
+    }
+
+    .seccion-servicios .card-container .card {
+        width: 100%;               /* la tarjeta ocupa el ancho disponible... */
+        max-width: 300px;          /* ...pero sin pasar de 300px */
+    }
+
+    /* ----- ADOPCIÓN Y VENTA ----- */
+    .venta-adopcion h2 {
+        font-size: 2.2rem;
+    }
+
+    .venta-adopcion p {
+        font-size: 1.2rem;
+    }
+
+    /* ----- URGENCIAS ----- */
+    .urgencias h2 {
+        font-size: 2rem;
+        margin: 10px 0;
+    }
+
+    .urgencias .card-container .card {
+        flex-direction: column;    /* imagen ARRIBA y texto ABAJO (antes en fila) */
+        width: 90%;
+        padding: 15px;
+        gap: 10px;
+    }
+
+    .urgencias .card-container .card img {
+        width: 100%;               /* la imagen se adapta a la tarjeta */
+    }
+
+    .urgencias .card-container .card h2 {
+        font-size: 1.8rem;
+        margin: 10px 0;
+        text-align: center;
+    }
+
+    .urgencias .card-container .card p {
+        font-size: 1.2rem;
+        margin: 10px 0;
+        text-align: center;
+    }
+
+    /* ----- FORMULARIO ----- */
+    .agenda-cita {
+        padding: 40px 15px;
+    }
+
+    .agenda-cita h2 {
+        font-size: 2.2rem;
+    }
+
+    .agenda-cita p {
+        font-size: 1.2rem;
+    }
+
+    .agenda-cita input,
+    .agenda-cita textarea {
+        padding: 14px;             /* campos menos "gordos" */
+    }
+
+    /* ----- FOOTER ----- */
+    .clinica-veterinaria {
+        justify-content: center;   /* todo centrado */
+        text-align: center;
+    }
+}
