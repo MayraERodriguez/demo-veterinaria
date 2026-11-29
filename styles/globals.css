@@ -1,0 +1,522 @@
+:root {
+    --cuerpo-texto: #FCEEEE;
+    --fondo-titulo: #0A445C;
+    --botones: #F59E0B;
+    --texto: #432818;
+    --fondo-tarjeta: rgba(178, 230, 202, 0.9);
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background: var(--cuerpo-texto);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/*/* -------------------HEADER-------------------*-/*/
+header {
+    padding: 5px 10px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: center;
+    background: var(--fondo-titulo);
+}
+
+.marca {
+    display: flex;
+    padding: 0px 15px;
+    align-items: center;
+    gap: 5px;
+}
+
+nav {
+    a {
+        margin: 0 10px;
+        font-family: 'Nunito', sans-serif;
+        font-size: 1rem;
+        font-weight: 700;
+        color: var(--cuerpo-texto);
+        text-decoration: none;
+
+    }
+}
+
+main {
+
+    padding: 0px;
+
+    .portada {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-evenly;
+
+    }
+
+    /* --------------------PRINCIPAL--------------------*/
+    .hero {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 30px 40px;
+
+        h1 {
+            margin: 10px 30px;
+            font-family: 'Fredoka', sans-serif;
+            font-size: 3.5rem;
+            font-weight: 700;
+            line-height: 1.1;
+            color: var(--fondo-titulo);
+        }
+
+        p {
+            margin: 10px 30px;
+            font-family: 'Fredoka', sans-serif;
+            font-size: 1.5rem;
+            font-weight: 400;
+            color: var(--texto);
+        }
+    }
+
+    .equipo {
+        margin: 30px 40px;
+        display: flex;
+        border-radius: 32px;
+        border: 9px solid var(--fondo-tarjeta);
+
+        .img-mascotas {
+            border-radius: 25px;
+            max-width: 100%;
+        }
+    }
+
+}
+
+.badge {
+    padding: 8px 8px;
+    margin: 15px 25px;
+    border-radius: 20px;
+    background: var(--fondo-tarjeta);
+    font-family: 'Nunito', sans-serif;
+    font-weight: 900;
+    font-size: .7rem;
+    color: var(--fondo-titulo);
+}
+
+
+.btn-emphasis {
+    padding: 12px 25px;
+    margin: 10px 25px;
+    font-family: 'Nunito', sans-serif;
+    color: var(--texto);
+    font-size: 0.9rem;
+    font-weight: 700;
+    background: var(--botones);
+    border: 1.5px solid var(--botones);
+    border-radius: 20px;
+    cursor: pointer;
+
+    &:hover {
+        background: var(--texto);
+        border: 1.5px solid var(--botones);
+        border-radius: 20px;
+        font-family: 'Nunito', sans-serif;
+        color: var(--cuerpo-texto);
+        font-weight: 700;
+    }
+
+}
+
+.btn-secondary {
+    padding: 12px 25px;
+    font-family: 'Nunito', sans-serif;
+    color: var(--texto);
+    font-size: 0.9rem;
+    font-weight: 700;
+    background: var(--cuerpo-texto);
+    border: 1.5px solid var(--fondo-titulo);
+    border-radius: 20px;
+    cursor: pointer;
+
+    &:hover {
+        font-family: 'Nunito', sans-serif;
+        color: var(--texto);
+        font-size: 0.9rem;
+        font-weight: 700;
+        background: linear-gradient(60deg, var(--cuerpo-texto), var(--botones));
+    }
+}
+
+.botones-hero {
+    display: flex;
+    /* pone los botones en fila */
+    flex-wrap: wrap;
+    /* si no caben, el segundo baja (útil en celular) */
+    align-items: center;
+    /* los alinea verticalmente al centro */
+    gap: 15px;
+    /* separación entre los dos botones */
+    margin: 10px 30px;
+    /* alinea con el título y el párrafo (que tienen 30px) */
+}
+
+.botones-hero .btn-emphasis {
+    margin: 0;
+    /* quita el margen de 25px que ya traía el botón naranja */
+}
+
+/* --------------------SECCION SERVICIOS--------------------*/
+.seccion-servicios {
+    padding: 8px 8px;
+    flex-direction: column;
+    background: var(--fondo-titulo);
+
+    h2 {
+        margin: 10px 10px;
+        text-align: center;
+        font-family: 'Fredoka', sans-serif;
+        font-size: 3rem;
+        font-weight: 700;
+        color: var(--cuerpo-texto);
+
+    }
+
+    p {
+        margin: 10px 10px;
+        text-align: center;
+        font-family: 'Nunito', sans-serif;
+        font-size: 1.5rem;
+        font-weight: 500;
+        color: var(--cuerpo-texto);
+    }
+
+    .card-container {
+        display: flex;
+        flex-wrap: wrap;
+        padding: 50px 100px 30px;
+        gap: 25px;
+        justify-content: center;
+
+        .card {
+            display: flex;
+            flex-wrap: wrap;
+            padding: 10px 10px;
+            border: 1px solid;
+            border-radius: 12px;
+            background: var(--cuerpo-texto);
+            width: 300px;
+           
+            img{
+                width: 300px;
+                height: 70%;
+            }
+            h3 {
+                margin: 8px 0px;
+                text-align: left;
+                font-size: 1.6rem;
+                font-family: 'Fredoka', sans-serif;
+                font-weight: 700;
+                color: var(--fondo-titulo);
+            }
+
+            p {
+                margin: 5px 0px;
+                text-align: left;
+                font-family: 'Nunito', sans-serif;
+                font-size: 1.2rem;
+                font-weight: 400;
+                color: var(--texto);
+            }
+
+        }
+    }
+}
+
+/* --------------------SECCION ADOPCION Y VENTA--------------------*/
+.venta-adopcion {
+    margin: 10px 10px;
+    padding: 20px 20px;
+
+    h2 {
+        margin: 10px 10px;
+        text-align: center;
+        font-family: 'Fredoka', sans-serif;
+        font-size: 3rem;
+        font-weight: 700;
+        color: var(--fondo-titulo);
+    }
+
+    p {
+        margin: 10px 10px;
+        text-align: center;
+        font-family: 'Nunito', sans-serif;
+        font-size: 1.5rem;
+        font-weight: 500;
+        color: var(--texto);
+    }
+
+    .card-container {
+        display: flex;
+        padding: 40px 20px 20px;
+        gap: 10px;
+        justify-content: center;
+        flex-wrap: wrap;
+
+        .card {
+
+            padding: 10px 10px;
+            border: 3px solid var(--texto);
+            border-radius: 12px;
+            background: var(--fondo-tarjeta);
+            width: 100%;
+            max-width: 600px;
+
+            h3 {
+                margin: 8px 0px;
+                text-align: left;
+                font-size: 1.6rem;
+                font-family: 'Fredoka', sans-serif;
+                font-weight: 700;
+                color: var(--fondo-titulo);
+            }
+
+            p {
+                margin: 5px 5px;
+                text-align: left;
+                font-family: 'Nunito', sans-serif;
+                font-size: 1.2rem;
+                font-weight: 500;
+                color: var(--texto);
+            }
+
+        }
+    }
+
+}
+
+/* --------------------SECCION DE URGENCIAS--------------------*/
+.urgencias {
+
+    padding: 40px 20px;
+
+    h2 {
+        margin: 20px 10px;
+        text-align: center;
+        font-family: 'Fredoka', sans-serif;
+        font-size: 3rem;
+        font-weight: 700;
+        color: var(--fondo-titulo);
+    }
+
+    p {
+        margin: 10px 10px;
+        text-align: center;
+        font-family: 'Nunito', sans-serif;
+        font-size: 1.5rem;
+        font-weight: 500;
+        color: var(--texto);
+    }
+
+    .card-container {
+        display: flex;
+        justify-content: center;
+
+        .card {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            gap: 30px;
+            width: 100%;
+            padding: 20px;
+            border-radius: 25px;
+            background: var(--fondo-titulo);
+
+            img {
+                border-radius: 25px;
+            }
+
+            h2 {
+                margin: 35px 30px;
+                text-align: left;
+                font-size: 3rem;
+                font-family: 'Fredoka', sans-serif;
+                font-weight: 700;
+                color: var(--cuerpo-texto);
+            }
+
+            p {
+                margin: 35px 30px;
+                text-align: left;
+                font-family: 'Nunito', sans-serif;
+                font-size: 1.5rem;
+                font-weight: 400;
+                color: var(--cuerpo-texto);
+            }
+
+            button {
+                margin: 25px 45px;
+                padding: 20px 25px;
+                font-family: 'Nunito', sans-serif;
+                font-size: 1.3rem;
+                font-weight: 500;
+                background: var(--botones);
+                border: 1.5px solid var(--botones);
+                border-radius: 20px;
+                cursor: pointer;
+
+                &:hover {
+                    margin: 25px 45px;
+                    padding: 20px 25px;
+                    font-family: 'Nunito', sans-serif;
+                    font-size: 1.3rem;
+                    font-weight: 500;
+                    background: var(--texto);
+                    border: 1.5px solid var(--botones);
+                    border-radius: 20px;
+
+                }
+            }
+        }
+    }
+
+}
+
+/* --------------------SECCION DE CONTACTANOS--------------------*/
+.agenda-cita {
+    padding: 60px 20px;
+    background: var(--fondo-tarjeta);
+
+    h2 {
+        margin: 10 0 0px;
+        text-align: center;
+        font-family: 'Fredoka', sans-serif;
+        font-size: 3rem;
+        font-weight: 700;
+        color: var(--fondo-titulo);
+    }
+
+    p {
+        margin: 0 0 30px;
+        text-align: center;
+        font-family: 'Nunito', sans-serif;
+        font-size: 1.5rem;
+        color: var(--texto);
+    }
+
+    form {
+        max-width: 950px;
+        margin: 0 auto;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .campo {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+    }
+
+    label {
+        font-family: 'Nunito', sans-serif;
+        font-size: 1.1rem;
+        font-weight: 700;
+        color: var(--texto);
+    }
+
+    input,
+    textarea {
+        padding: 20px;
+        font-family: 'Nunito', sans-serif;
+        font-size: 1.1rem;
+        background: var(--cuerpo-texto);
+        border: 2px solid var(--fondo-titulo);
+        border-radius: 14px;
+    }
+
+    input:focus {
+        outline: none;
+        border-color: var(--botones);
+    }
+
+    textarea:focus {
+        outline: none;
+        border-color: var(--botones);
+    }
+
+    button {
+        margin: 0;
+        padding: 22px;
+        font-size: 1.3rem;
+        font-weight: 700;
+        border-radius: 40px;
+        cursor: pointer;
+    }
+}
+
+/* --------------------footer--------------------*/
+.clinica-veterinaria {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 35px 20px;
+    background: var(--fondo-titulo);
+
+}
+
+.elaborado-por {
+    font-size: 0.8rem;
+    font-family: 'Nunito', sans-serif;
+    color: var(--cuerpo-texto);
+}
+
+.clinica-veterinaria a {
+    color: var(--botones);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.clinica-veterinaria a:hover {
+    text-decoration: underline;
+}
+
+.redes {
+    display: flex;
+    /* pone los 3 íconos en fila */
+    gap: 12px;
+    /* espacio entre cada ícono */
+    border-radius: 40px;
+}
+
+.redes img {
+    display: block;
+    /* quita un espacio fantasma que el navegador deja debajo de las imágenes */
+    transition: transform 0.2s;
+    /* hace suave la animación de abajo */
+}
+
+.redes img:hover {
+    transform: scale(1.2);
+    /* al pasar el mouse, el ícono crece un poco */
+}
+
+.btn-emphasis,
+.btn-secondary {
+    display: inline-block;
+    /* hace que el enlace respete el tamaño y los márgenes, como un botón */
+    text-decoration: none;
+    /* quita el subrayado */
+    color: var(--fondo-titulo);
+    /* quita el azul de enlace */
+    cursor: pointer;
+    /* muestra la manita al pasar el mouse */
+}
+
