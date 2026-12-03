@@ -78,8 +78,8 @@ main {
         p {
             margin: 10px 30px;
             font-family: 'Fredoka', sans-serif;
-            font-size: 1.5rem;
-            font-weight: 400;
+            font-size: 1.2rem;
+            font-weight: 500;
             color: var(--texto);
         }
     }
@@ -111,11 +111,11 @@ main {
 
 
 .btn-emphasis {
-    padding: 12px 25px;
+    padding: 10px 22px;
     margin: 10px 25px;
     font-family: 'Nunito', sans-serif;
     color: var(--texto);
-    font-size: 0.9rem;
+    font-size: 1rem;
     font-weight: 700;
     background: var(--botones);
     border: 1.5px solid var(--botones);
@@ -134,10 +134,10 @@ main {
 }
 
 .btn-secondary {
-    padding: 12px 25px;
+    padding: 10px 22px;
     font-family: 'Nunito', sans-serif;
     color: var(--texto);
-    font-size: 0.9rem;
+    font-size: 1rem;
     font-weight: 700;
     background: var(--cuerpo-texto);
     border: 1.5px solid var(--fondo-titulo);
@@ -147,7 +147,6 @@ main {
     &:hover {
         font-family: 'Nunito', sans-serif;
         color: var(--texto);
-        font-size: 0.9rem;
         font-weight: 700;
         background: linear-gradient(60deg, var(--cuerpo-texto), var(--botones));
     }
@@ -173,7 +172,7 @@ main {
 
 /* --------------------SECCION SERVICIOS--------------------*/
 .seccion-servicios {
-    padding: 8px 8px;
+    padding: 5px 5px;
     flex-direction: column;
     background: var(--fondo-titulo);
 
@@ -181,7 +180,7 @@ main {
         margin: 10px 10px;
         text-align: center;
         font-family: 'Fredoka', sans-serif;
-        font-size: 3rem;
+        font-size: 2.5rem;
         font-weight: 700;
         color: var(--cuerpo-texto);
 
@@ -191,7 +190,7 @@ main {
         margin: 10px 10px;
         text-align: center;
         font-family: 'Nunito', sans-serif;
-        font-size: 1.5rem;
+        font-size: 1.2rem;
         font-weight: 500;
         color: var(--cuerpo-texto);
     }
@@ -199,8 +198,8 @@ main {
     .card-container {
         display: flex;
         flex-wrap: wrap;
-        padding: 50px 100px 30px;
-        gap: 25px;
+        padding: 30px 90px 30px;
+        gap: 20px;
         justify-content: center;
 
         .card {
@@ -211,25 +210,28 @@ main {
             border-radius: 12px;
             background: var(--cuerpo-texto);
             width: 300px;
-           
-            img{
+
+            img {
                 width: 300px;
                 height: 70%;
             }
+
             h3 {
-                margin: 8px 0px;
+                margin: 4px 0px;
                 text-align: left;
-                font-size: 1.6rem;
+                font-size: 1.5rem;
+                line-height: 1.5;
                 font-family: 'Fredoka', sans-serif;
                 font-weight: 700;
                 color: var(--fondo-titulo);
             }
 
             p {
-                margin: 5px 0px;
+                margin-top: 0px;
                 text-align: left;
                 font-family: 'Nunito', sans-serif;
-                font-size: 1.2rem;
+                font-size: 1rem;
+                line-height: 1.1;
                 font-weight: 400;
                 color: var(--texto);
             }
@@ -247,7 +249,7 @@ main {
         margin: 10px 10px;
         text-align: center;
         font-family: 'Fredoka', sans-serif;
-        font-size: 3rem;
+        font-size: 2.5rem;
         font-weight: 700;
         color: var(--fondo-titulo);
     }
@@ -256,7 +258,7 @@ main {
         margin: 10px 10px;
         text-align: center;
         font-family: 'Nunito', sans-serif;
-        font-size: 1.5rem;
+        font-size: 1.2rem;
         font-weight: 500;
         color: var(--texto);
     }
@@ -280,7 +282,7 @@ main {
             h3 {
                 margin: 8px 0px;
                 text-align: left;
-                font-size: 1.6rem;
+                font-size: 1.5rem;
                 font-family: 'Fredoka', sans-serif;
                 font-weight: 700;
                 color: var(--fondo-titulo);
@@ -290,7 +292,7 @@ main {
                 margin: 5px 5px;
                 text-align: left;
                 font-family: 'Nunito', sans-serif;
-                font-size: 1.2rem;
+                font-size: 1.1rem;
                 font-weight: 500;
                 color: var(--texto);
             }
@@ -303,25 +305,7 @@ main {
 /* --------------------SECCION DE URGENCIAS--------------------*/
 .urgencias {
 
-    padding: 40px 20px;
-
-    h2 {
-        margin: 20px 10px;
-        text-align: center;
-        font-family: 'Fredoka', sans-serif;
-        font-size: 3rem;
-        font-weight: 700;
-        color: var(--fondo-titulo);
-    }
-
-    p {
-        margin: 10px 10px;
-        text-align: center;
-        font-family: 'Nunito', sans-serif;
-        font-size: 1.5rem;
-        font-weight: 500;
-        color: var(--texto);
-    }
+    padding: 30px 30px;
 
     .card-container {
         display: flex;
@@ -332,7 +316,7 @@ main {
             flex-direction: row;
             align-items: center;
             gap: 30px;
-            width: 100%;
+            width: 82%;
             padding: 20px;
             border-radius: 25px;
             background: var(--fondo-titulo);
@@ -344,7 +328,7 @@ main {
             h2 {
                 margin: 35px 30px;
                 text-align: left;
-                font-size: 3rem;
+                font-size: 2.5rem;
                 font-family: 'Fredoka', sans-serif;
                 font-weight: 700;
                 color: var(--cuerpo-texto);
@@ -354,16 +338,16 @@ main {
                 margin: 35px 30px;
                 text-align: left;
                 font-family: 'Nunito', sans-serif;
-                font-size: 1.5rem;
-                font-weight: 400;
+                font-size: 1.2rem;
+                font-weight: 500;
                 color: var(--cuerpo-texto);
             }
 
             button {
-                margin: 25px 45px;
+                margin: 35px 45px;
                 padding: 20px 25px;
                 font-family: 'Nunito', sans-serif;
-                font-size: 1.3rem;
+                font-size: 2.3rem;
                 font-weight: 500;
                 background: var(--botones);
                 border: 1.5px solid var(--botones);
@@ -374,7 +358,6 @@ main {
                     margin: 25px 45px;
                     padding: 20px 25px;
                     font-family: 'Nunito', sans-serif;
-                    font-size: 1.3rem;
                     font-weight: 500;
                     background: var(--texto);
                     border: 1.5px solid var(--botones);
@@ -389,23 +372,23 @@ main {
 
 /* --------------------SECCION DE CONTACTANOS--------------------*/
 .agenda-cita {
-    padding: 60px 20px;
+    padding: 20px 20px;
     background: var(--fondo-tarjeta);
 
     h2 {
-        margin: 10 0 0px;
+        margin: 5px 0 0;
         text-align: center;
         font-family: 'Fredoka', sans-serif;
-        font-size: 3rem;
+        font-size: 2.5rem;
         font-weight: 700;
         color: var(--fondo-titulo);
     }
 
     p {
-        margin: 0 0 30px;
+        margin: 0 0 10px;
         text-align: center;
         font-family: 'Nunito', sans-serif;
-        font-size: 1.5rem;
+        font-size: 1.2rem;
         color: var(--texto);
     }
 
@@ -425,7 +408,7 @@ main {
 
     label {
         font-family: 'Nunito', sans-serif;
-        font-size: 1.1rem;
+        font-size: 1.2rem;
         font-weight: 700;
         color: var(--texto);
     }
@@ -452,8 +435,8 @@ main {
 
     button {
         margin: 0;
-        padding: 22px;
-        font-size: 1.3rem;
+        padding: 20px;
+        font-size: 1.8rem;
         font-weight: 700;
         border-radius: 40px;
         cursor: pointer;
@@ -520,36 +503,62 @@ main {
     /* muestra la manita al pasar el mouse */
 }
 
-/* ==================== CELULAR Y TABLET ==================== */
-/* Todo lo de adentro aplica SOLO si la pantalla mide 768px o menos */
+.badge-academico {
+    padding: 8px 8px;
+    margin: 15px 25px;
+    border-radius: 20px;
+    background: var(--fondo-tarjeta);
+    font-family: 'Nunito', sans-serif;
+    font-weight: 900;
+    font-size: .7rem;
+    color: var(--fondo-titulo);
+}
+
+/* ==================================================================
+   VERSION PARA CELULAR Y TABLET
+   Todo lo que está aquí adentro SOLO se aplica cuando la pantalla
+   mide 768px de ancho o menos. En computadora no cambia nada.
+   ================================================================== */
 @media (max-width: 768px) {
 
-    /* ----- HEADER ----- */
+    body {
+        overflow-x: hidden;
+    }
+
+    /* ----- ENCABEZADO ----- */
     header {
-        justify-content: center;   /* centra logo, menú y botón */
+        justify-content: center;
         gap: 5px;
     }
 
-    nav a {
-        margin: 0 6px;             /* links del menú más juntos */
-        font-size: 0.95rem;
+    nav {
+        text-align: center;
+        /* centra los links, también la 2.ª línea */
     }
 
-    /* ----- HERO (portada) ----- */
+    nav a {
+        display: inline-block;
+        white-space: nowrap;
+        /* "Urgencias 24h" ya no se parte en dos */
+        margin: 10px 8px;
+    }
+
+    /* ----- PORTADA (HERO) ----- */
     main .portada {
-        justify-content: center;   /* centra la imagen cuando baja del texto */
+        justify-content: center;
     }
 
     main .hero {
-        padding: 30px 20px;        /* menos espacio a los lados */
+        padding: 20px;
     }
 
     main .hero br {
-        display: none;             /* quita los saltos de línea forzados del HTML */
+        display: none;
+        /* quita los saltos de línea forzados */
     }
 
     main .hero h1 {
-        font-size: 2.2rem;         /* título más chico para que quepa */
+        font-size: 2.2rem;
         margin: 10px 0;
     }
 
@@ -559,19 +568,19 @@ main {
     }
 
     .badge {
-        margin: 10px 0;            /* el badge tenía 45px de margen, mucho para celular */
+        margin: 10px 0;
     }
 
     .botones-hero {
-        margin: 10px 0;            /* alinea con el título (que ya no tiene 30px) */
+        margin: 10px 0;
     }
 
     main .equipo {
-        margin: 20px;              /* menos margen para que no se salga */
+        margin: 10px 20px 30px;
     }
 
     main .equipo .img-mascotas {
-        width: 100%;               /* la imagen se ajusta al ancho disponible */
+        width: 100%;
     }
 
     /* ----- SERVICIOS ----- */
@@ -584,15 +593,27 @@ main {
     }
 
     .seccion-servicios .card-container {
-        padding: 30px 15px;        /* antes 50px 100px: en celular no cabe */
+        padding: 20px 10px;
     }
 
     .seccion-servicios .card-container .card {
-        width: 100%;               /* la tarjeta ocupa el ancho disponible... */
-        max-width: 300px;          /* ...pero sin pasar de 300px */
+        box-sizing: border-box;
+        /* el padding cuenta DENTRO del ancho */
+        width: 100%;
+        max-width: 320px;
+    }
+
+    .seccion-servicios .card-container .card img {
+        width: 100%;
+        /* antes 300px fijos: se salían de la tarjeta */
+        height: auto;
     }
 
     /* ----- ADOPCIÓN Y VENTA ----- */
+    .venta-adopcion {
+        padding: 20px 10px;
+    }
+
     .venta-adopcion h2 {
         font-size: 2.2rem;
     }
@@ -601,21 +622,30 @@ main {
         font-size: 1.2rem;
     }
 
+    .venta-adopcion .card-container {
+        padding: 20px 0;
+    }
+
+    .venta-adopcion .card-container .card {
+        box-sizing: border-box;
+    }
+
     /* ----- URGENCIAS ----- */
-    .urgencias h2 {
-        font-size: 2rem;
-        margin: 10px 0;
+    .urgencias {
+        padding: 20px 10px;
     }
 
     .urgencias .card-container .card {
-        flex-direction: column;    /* imagen ARRIBA y texto ABAJO (antes en fila) */
-        width: 90%;
+        box-sizing: border-box;
+        flex-direction: column;
+        /* imagen ARRIBA, texto ABAJO */
+        width: 100%;
         padding: 15px;
         gap: 10px;
     }
 
     .urgencias .card-container .card img {
-        width: 100%;               /* la imagen se adapta a la tarjeta */
+        width: 100%;
     }
 
     .urgencias .card-container .card h2 {
@@ -630,9 +660,14 @@ main {
         text-align: center;
     }
 
+    .urgencias .card-container .card .btn-emphasis {
+        margin: 10px 0;
+        text-align: center;
+    }
+
     /* ----- FORMULARIO ----- */
     .agenda-cita {
-        padding: 40px 15px;
+        padding: 30px 15px;
     }
 
     .agenda-cita h2 {
@@ -645,12 +680,21 @@ main {
 
     .agenda-cita input,
     .agenda-cita textarea {
-        padding: 14px;             /* campos menos "gordos" */
+        box-sizing: border-box;
+        /* los campos NUNCA pasan del ancho disponible */
+        width: 100%;
+        padding: 14px;
     }
 
-    /* ----- FOOTER ----- */
+    .agenda-cita button {
+        padding: 16px;
+        font-size: 1.4rem;
+        /* antes 2rem: muy grande para celular */
+    }
+
+    /* ----- PIE DE PÁGINA ----- */
     .clinica-veterinaria {
-        justify-content: center;   /* todo centrado */
+        justify-content: center;
         text-align: center;
     }
 }
