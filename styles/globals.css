@@ -4,6 +4,7 @@
     --botones: #F59E0B;
     --texto: #432818;
     --fondo-tarjeta: rgba(178, 230, 202, 0.9);
+    --btn-burguer: #fceeee7e;
 }
 
 body {
@@ -26,23 +27,44 @@ header {
     justify-content: space-evenly;
     align-items: center;
     background: var(--fondo-titulo);
+
+
+    .brand {
+        display: flex;
+        gap: 7px;
+    }
+
+    nav {
+        a {
+            margin: 0 10px;
+            font-family: 'Nunito', sans-serif;
+            font-size: 1rem;
+            font-weight: 700;
+            color: var(--cuerpo-texto);
+            text-decoration: none;
+
+        }
+    }
 }
 
-.marca {
-    display: flex;
-    padding: 0px 15px;
-    align-items: center;
-    gap: 5px;
-}
+aside {
+    padding: 0px 160px;
+    background: var(--cuerpo-texto);
+    width: 325px;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: -700px;
 
-nav {
-    a {
-        margin: 0 10px;
-        font-family: 'Nunito', sans-serif;
-        font-size: 1rem;
-        font-weight: 700;
-        color: var(--cuerpo-texto);
-        text-decoration: none;
+    nav {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+
+        a {
+            color: var(--fondo-titulo);
+            text-decoration: none;
+        }
 
     }
 }
@@ -109,6 +131,24 @@ main {
     color: var(--fondo-titulo);
 }
 
+.btn-burguer {
+    display: none;
+    /* en PC se esconde; el @media de abajo la muestra en celular */
+    flex-direction: column;
+    width: 45px;
+    height: 45px;
+    background: transparent;
+    border: 1px solid var(--btn-burguer);
+    border-radius: 7px;
+    gap: 7px;
+    justify-content: center;
+
+    span {
+        width: 30px;
+        height: 3px;
+        background: var(--btn-burguer);
+    }
+}
 
 .btn-emphasis {
     padding: 10px 22px;
@@ -154,20 +194,14 @@ main {
 
 .botones-hero {
     display: flex;
-    /* pone los botones en fila */
     flex-wrap: wrap;
-    /* si no caben, el segundo baja (útil en celular) */
     align-items: center;
-    /* los alinea verticalmente al centro */
     gap: 15px;
-    /* separación entre los dos botones */
     margin: 10px 30px;
-    /* alinea con el título y el párrafo (que tienen 30px) */
 }
 
 .botones-hero .btn-emphasis {
     margin: 0;
-    /* quita el margen de 25px que ya traía el botón naranja */
 }
 
 /* --------------------SECCION SERVICIOS--------------------*/
@@ -473,9 +507,7 @@ main {
 
 .redes {
     display: flex;
-    /* pone los 3 íconos en fila */
     gap: 12px;
-    /* espacio entre cada ícono */
     border-radius: 40px;
 }
 
@@ -483,7 +515,6 @@ main {
     display: block;
     /* quita un espacio fantasma que el navegador deja debajo de las imágenes */
     transition: transform 0.2s;
-    /* hace suave la animación de abajo */
 }
 
 .redes img:hover {
@@ -515,186 +546,218 @@ main {
 }
 
 /* ==================================================================
-   VERSION PARA CELULAR Y TABLET
-   Todo lo que está aquí adentro SOLO se aplica cuando la pantalla
-   mide 768px de ancho o menos. En computadora no cambia nada.
+   VERSION PARA CELULAR Y TABLET (pantallas de 768px de ancho o menos)
    ================================================================== */
 @media (max-width: 768px) {
 
-    body {
-        overflow-x: hidden;
-    }
-
-    /* ----- ENCABEZADO ----- */
+    /* ---------- HEADER (barra de arriba) ---------- */
     header {
-        justify-content: center;
-        gap: 5px;
+        justify-content: space-between;
+        padding: 10px;
     }
 
-    nav {
+    /* hamburguesa y logo en FILA (antes estaban en columna) */
+    header .brand {
+        flex-direction: row;
+        align-items: center;
+        gap: 10px;
+    }
+
+    header .brand img {
+        width: 150px;
+        height: auto;
+    }
+
+    /* el menu de arriba se esconde en celular */
+    header nav {
+        display: none;
+    }
+
+    /* el boton "Agendar Cita" mas chico para que quepa junto al logo */
+    header .btn-emphasis {
+        margin: 0;
+        padding: 8px 14px;
+        font-size: 0.9rem;
+    }
+
+    /* aqui SI se muestra la hamburguesa */
+    .btn-burguer {
+        display: flex;
+    }
+
+    /* ---------- MENU LATERAL (aside) ---------- */
+    aside {
+        width: 70%;
+        max-width: 300px;
+        padding: 20px;
+        box-sizing: border-box;
+        /* -100% = totalmente escondido fuera de la pantalla */
+        left: -100%;
+        z-index: 1000;
+        transition: left 0.3s ease;
+    }
+
+    aside h2 {
+        font-family: 'Fredoka', sans-serif;
+        color: var(--fondo-titulo);
+    }
+
+    aside nav a {
+        font-family: 'Nunito', sans-serif;
+        font-size: 1.2rem;
+        font-weight: 700;
+    }
+
+    /* ---------- BOTONES EN GENERAL ---------- */
+    .btn-emphasis,
+    .btn-secondary {
         text-align: center;
-        /* centra los links, también la 2.ª línea */
     }
 
-    nav a {
-        display: inline-block;
-        white-space: nowrap;
-        /* "Urgencias 24h" ya no se parte en dos */
-        margin: 10px 8px;
-    }
-
-    /* ----- PORTADA (HERO) ----- */
+    /* ---------- PORTADA ---------- */
+    /* hero (texto) arriba y foto abajo, uno debajo del otro */
     main .portada {
-        justify-content: center;
+        flex-direction: column;
+        align-items: stretch;
     }
 
     main .hero {
-        padding: 20px;
-    }
-
-    main .hero br {
-        display: none;
-        /* quita los saltos de línea forzados */
+        align-items: center;
+        text-align: center;
+        padding: 10px;
     }
 
     main .hero h1 {
         font-size: 2.2rem;
-        margin: 10px 0;
+        margin: 10px;
     }
 
     main .hero p {
-        font-size: 1.2rem;
-        margin: 10px 0;
+        font-size: 1.1rem;
+        margin: 10px;
     }
 
-    .badge {
-        margin: 10px 0;
+    /* los <br> del HTML fuerzan saltos de linea que en celular se ven mal */
+    main .hero br {
+        display: none;
     }
 
     .botones-hero {
-        margin: 10px 0;
+        justify-content: center;
+        margin: 10px;
     }
 
     main .equipo {
         margin: 10px 20px 30px;
     }
 
-    main .equipo .img-mascotas {
-        width: 100%;
-    }
-
-    /* ----- SERVICIOS ----- */
+    /* ---------- SERVICIOS ---------- */
     .seccion-servicios h2 {
-        font-size: 2.2rem;
+        font-size: 2rem;
     }
 
     .seccion-servicios p {
-        font-size: 1.2rem;
+        font-size: 1.1rem;
     }
 
+    /* antes tenia 90px a cada lado: en celular no cabia */
     .seccion-servicios .card-container {
         padding: 20px 10px;
     }
 
     .seccion-servicios .card-container .card {
-        box-sizing: border-box;
-        /* el padding cuenta DENTRO del ancho */
         width: 100%;
         max-width: 320px;
+        box-sizing: border-box;
     }
 
     .seccion-servicios .card-container .card img {
         width: 100%;
-        /* antes 300px fijos: se salían de la tarjeta */
         height: auto;
     }
 
-    /* ----- ADOPCIÓN Y VENTA ----- */
+    /* ---------- ADOPCION Y VENTA ---------- */
     .venta-adopcion {
-        padding: 20px 10px;
+        margin: 10px 0;
+        padding: 10px;
     }
 
     .venta-adopcion h2 {
-        font-size: 2.2rem;
-    }
-
-    .venta-adopcion p {
-        font-size: 1.2rem;
+        font-size: 2rem;
     }
 
     .venta-adopcion .card-container {
-        padding: 20px 0;
+        padding: 20px 0 10px;
     }
 
+    /* box-sizing: el padding y el borde se cuentan DENTRO del 100% */
     .venta-adopcion .card-container .card {
         box-sizing: border-box;
     }
 
-    /* ----- URGENCIAS ----- */
+    /* ---------- URGENCIAS ---------- */
     .urgencias {
-        padding: 20px 10px;
+        padding: 15px;
     }
 
+    /* foto arriba y texto abajo (antes iban lado a lado y no cabian) */
     .urgencias .card-container .card {
-        box-sizing: border-box;
         flex-direction: column;
-        /* imagen ARRIBA, texto ABAJO */
+        align-items: stretch;
         width: 100%;
+        box-sizing: border-box;
         padding: 15px;
         gap: 10px;
     }
 
     .urgencias .card-container .card img {
-        width: 100%;
+        display: block;
+        margin: 0 auto;
     }
 
     .urgencias .card-container .card h2 {
         font-size: 1.8rem;
-        margin: 10px 0;
+        margin: 10px;
         text-align: center;
     }
 
     .urgencias .card-container .card p {
-        font-size: 1.2rem;
-        margin: 10px 0;
+        font-size: 1.1rem;
+        margin: 10px;
         text-align: center;
     }
 
-    .urgencias .card-container .card .btn-emphasis {
-        margin: 10px 0;
-        text-align: center;
+    /* el boton de llamar ocupa todo el ancho para que sea facil tocarlo */
+    .urgencias .btn-emphasis {
+        display: block;
+        margin: 10px;
     }
 
-    /* ----- FORMULARIO ----- */
-    .agenda-cita {
-        padding: 30px 15px;
-    }
-
+    /* ---------- FORMULARIO ---------- */
     .agenda-cita h2 {
-        font-size: 2.2rem;
+        font-size: 2rem;
     }
 
     .agenda-cita p {
-        font-size: 1.2rem;
+        font-size: 1.1rem;
     }
 
     .agenda-cita input,
     .agenda-cita textarea {
-        box-sizing: border-box;
-        /* los campos NUNCA pasan del ancho disponible */
-        width: 100%;
         padding: 14px;
+        font-size: 1rem;
     }
 
     .agenda-cita button {
-        padding: 16px;
-        font-size: 1.4rem;
-        /* antes 2rem: muy grande para celular */
+        padding: 15px;
+        font-size: 1.3rem;
     }
 
-    /* ----- PIE DE PÁGINA ----- */
+    /* ---------- FOOTER ---------- */
     .clinica-veterinaria {
+        flex-direction: column;
         justify-content: center;
         text-align: center;
+        padding: 25px 15px;
     }
 }
